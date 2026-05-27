@@ -1,0 +1,396 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    width: 350px;
+}
+
+.todo-list {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.title h2 {
+    text-align: center;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+}
+
+.row input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.btn {
+    padding: 10px 15px;
+    border: none;
+    background: #28a745;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background: #218838;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    background: #eee;
+    margin-top: 8px;
+    border-radius: 5px;
+}
+
+li span {
+    cursor: pointer;
+    color: red;
+    font-weight: bold;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(
+        135deg,
+        #0f0c29,
+        #302b63,
+        #24243e
+    );
+
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+}
+body::before {
+    content: "";
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    background-image:
+        radial-gradient(white 1px, transparent 1px),
+        radial-gradient(white 1px, transparent 1px);
+
+    background-size: 50px 50px;
+    background-position: 0 0, 25px 25px;
+
+    opacity: 0.2;
+    animation: stars 60s linear infinite;
+}
+
+@keyframes stars {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-500px);
+    }
+}
+.todo-list {
+    position: relative;
+    z-index: 1;
+}
+/* Shooting Stars */
+
+.shooting-star {
+    position: absolute;
+    top: -10px;
+    width: 2px;
+    height: 120px;
+    background: linear-gradient(
+        -45deg,
+        white,
+        rgba(255,255,255,0)
+    );
+
+    opacity: 0.8;
+    border-radius: 999px;
+    transform: rotate(45deg);
+
+    animation: shooting 3s linear infinite;
+}
+
+.shooting-star:nth-child(1) {
+    left: 10%;
+    animation-delay: 0s;
+}
+
+.shooting-star:nth-child(2) {
+    left: 40%;
+    animation-delay: 1.5s;
+}
+
+.shooting-star:nth-child(3) {
+    left: 70%;
+    animation-delay: 3s;
+}
+
+.shooting-star:nth-child(4) {
+    left: 90%;
+    animation-delay: 4.5s;
+}
+
+@keyframes shooting {
+    0% {
+        transform: translate(0,0) rotate(45deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translate(-600px,600px) rotate(45deg);
+        opacity: 0;
+    }
+}
+/* PLANETS */
+
+.planet {
+    position: absolute;
+    border-radius: 50%;
+    z-index: 0;
+    animation: float 6s ease-in-out infinite;
+}
+
+/* Purple planet */
+.planet1 {
+    width: 120px;
+    height: 120px;
+    background: radial-gradient(circle at 30% 30%, #c084fc, #4c1d95);
+
+    top: 10%;
+    left: 8%;
+
+    box-shadow: 0 0 40px rgba(192,132,252,0.5);
+}
+
+/* Blue planet */
+.planet2 {
+    width: 180px;
+    height: 180px;
+    background: radial-gradient(circle at 30% 30%, #60a5fa, #1e3a8a);
+
+    bottom: 5%;
+    right: 5%;
+
+    box-shadow: 0 0 50px rgba(96,165,250,0.5);
+
+    animation-delay: 2s;
+}
+
+/* Small orange planet */
+.planet3 {
+    width: 70px;
+    height: 70px;
+    background: radial-gradient(circle at 30% 30%, #fdba74, #c2410c);
+
+    top: 60%;
+    left: 15%;
+
+    box-shadow: 0 0 30px rgba(251,146,60,0.5);
+
+    animation-delay: 4s;
+}
+
+/* Floating animation */
+
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+/* CYBERPUNK NEON UI */
+
+.todo-list {
+    position: relative;
+    z-index: 1;
+
+    background: rgba(15, 15, 35, 0.75);
+
+    border: 1px solid rgba(255,255,255,0.1);
+
+    backdrop-filter: blur(12px);
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 0 10px #00ffff,
+        0 0 20px #00ffff,
+        0 0 40px rgba(0,255,255,0.5);
+
+    padding: 25px;
+}
+
+/* TITLE */
+
+.title h2 {
+    color: #fff;
+
+    text-align: center;
+
+    letter-spacing: 3px;
+
+    text-transform: uppercase;
+
+    text-shadow:
+        0 0 5px #ff00ff,
+        0 0 10px #ff00ff,
+        0 0 20px #ff00ff;
+}
+
+/* INPUT */
+
+.row input {
+    background: rgba(255,255,255,0.05);
+
+    border: 1px solid #00ffff;
+
+    color: white;
+
+    padding: 12px;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    transition: 0.3s;
+
+    box-shadow:
+        0 0 5px rgba(0,255,255,0.5);
+}
+
+.row input:focus {
+    box-shadow:
+        0 0 10px #00ffff,
+        0 0 20px #00ffff;
+}
+
+/* BUTTON */
+
+.btn {
+    background: transparent;
+
+    border: 1px solid #ff00ff;
+
+    color: #ff00ff;
+
+    padding: 12px 18px;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    text-transform: uppercase;
+
+    font-weight: bold;
+
+    box-shadow:
+        0 0 5px #ff00ff;
+}
+
+.btn:hover {
+    background: #ff00ff;
+
+    color: black;
+
+    box-shadow:
+        0 0 10px #ff00ff,
+        0 0 20px #ff00ff,
+        0 0 40px #ff00ff;
+}
+
+/* TASKS */
+
+li {
+    background: rgba(255,255,255,0.05);
+
+    color: white;
+
+    border: 1px solid rgba(255,255,255,0.1);
+
+    border-radius: 10px;
+
+    margin-top: 10px;
+
+    padding: 12px;
+
+    transition: 0.3s;
+
+    box-shadow:
+        0 0 5px rgba(0,255,255,0.2);
+}
+
+li:hover {
+    transform: translateX(5px);
+
+    box-shadow:
+        0 0 10px #00ffff;
+}
+
+/* DELETE */
+
+li span {
+    color: #ff4d6d;
+
+    font-size: 20px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+li span:hover {
+    color: white;
+
+    text-shadow:
+        0 0 10px #ff4d6d,
+        0 0 20px #ff4d6d;
+}
+/* MATRIX */
+
+#matrix {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    z-index: -3;
+}
